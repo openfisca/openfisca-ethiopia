@@ -1,0 +1,119 @@
+# Impôt sur les bénéfices (Schedule C) : 286/2002, 979/2016, 1395/2025. Année fiscale commençant le 8 juillet,
+# écrite « year:AAAA-07 ». Calculs à la main en commentaire.
+
+- name: Body under 286/2002, 30%
+  period: year:2010-07
+  absolute_error_margin: 0.01
+  input:
+    personne_morale: true
+    benefice_imposable_entreprise: 100000
+  output:
+    impot_benefices_entreprise: 30000
+
+- name: Other person under 286/2002, annual schedule
+  period: year:2010-07
+  absolute_error_margin: 0.01
+  input:
+    benefice_imposable_entreprise: 50000
+  output:
+    # 6,000 x 10% + 9,000 x 15% + 11,400 x 20% + 14,400 x 25% + 7,400 x 30%
+    # = 600 + 1,350 + 2,280 + 3,600 + 2,220
+    impot_benefices_entreprise: 10050
+
+- name: Other person under 979/2016, annual schedule, no minimum tax yet
+  period: year:2020-07
+  absolute_error_margin: 0.01
+  input:
+    benefice_imposable_entreprise: 150000
+    chiffre_affaires_entreprise: 5000000
+  output:
+    # 12,600 x 10% + 18,600 x 15% + 24,600 x 20% + 30,600 x 25% + 37,200 x 30% + 19,200 x 35%
+    # = 1,260 + 2,790 + 4,920 + 7,650 + 11,160 + 6,720
+    impot_benefices_bareme: 34500
+    impot_minimum_alternatif: 0
+    impot_benefices_entreprise: 34500
+
+- name: Category A person under 1395/2025, minimum tax above the tax on profit
+  period: year:2025-07
+  absolute_error_margin: 0.01
+  input:
+    benefice_imposable_entreprise: 200000
+    chiffre_affaires_entreprise: 3000000
+  output:
+    categorie_contribuable: a
+    # 24,000 x 15% + 36,000 x 20% + 36,000 x 25% + 48,000 x 30% + 32,000 x 35%
+    # = 3,600 + 7,200 + 9,000 + 14,400 + 11,200
+    impot_benefices_bareme: 45400
+    # 2.5% x 3,000,000 - 45,400
+    impot_minimum_alternatif: 29600
+    impot_benefices_entreprise: 75000
+
+- name: Body under 1395/2025, tax on profit above the minimum tax
+  period: year:2025-07
+  absolute_error_margin: 0.01
+  input:
+    personne_morale: true
+    benefice_imposable_entreprise: 1000000
+    chiffre_affaires_entreprise: 10000000
+  output:
+    # 30% x 1,000,000 = 300,000 > 2.5% x 10,000,000 = 250,000
+    impot_minimum_alternatif: 0
+    impot_benefices_entreprise: 300000
+
+- name: Loss, no tax on profit
+  period: year:2020-07
+  absolute_error_margin: 0.01
+  input:
+    benefice_imposable_entreprise: -50000
+  output:
+    impot_benefices_entreprise: 0
+
+- name: Categories under Regulation 78/2002 (B is "over birr 100,000")
+  period: year:2010-07
+  input:
+    personne_morale: [false, false, false, false, true]
+    chiffre_affaires_entreprise: [100000, 100001, 499999, 500000, 0]
+  output:
+    categorie_contribuable: [c, b, b, a, a]
+
+- name: Categories under 979/2016 (B from 500,000 included)
+  period: year:2020-07
+  input:
+    chiffre_affaires_entreprise: [499999, 500000, 999999, 1000000]
+  output:
+    categorie_contribuable: [c, b, b, a]
+
+- name: Categories under 1395/2025, category C abolished
+  period: year:2025-07
+  input:
+    chiffre_affaires_entreprise: [100, 1999999, 2000000]
+  output:
+    categorie_contribuable: [b, b, a]
+
+- name: Category B under 1395/2025, tax on gross sales, rate of the bracket on the whole receipts
+  period: year:2025-07
+  absolute_error_margin: 0.01
+  input:
+    chiffre_affaires_entreprise: [100000, 100001, 800000, 1999999]
+    benefice_imposable_entreprise: [50000, 50000, 100000, 500000]
+  output:
+    regime_ventes_brutes: [true, true, true, true]
+    # 2% x 100,000; 3% x 100,001; 5% x 800,000; 9% x 1,999,999
+    impot_ventes_brutes: [2000, 3000.03, 40000, 179999.91]
+    impot_minimum_alternatif: [0, 0, 0, 0]
+    impot_benefices_entreprise: [2000, 3000.03, 40000, 179999.91]
+
+- name: Category B outside the tax on gross sales (VAT-registered), schedule and minimum tax
+  period: year:2025-07
+  absolute_error_margin: 0.01
+  input:
+    chiffre_affaires_entreprise: 800000
+    benefice_imposable_entreprise: 100000
+    exclu_impot_ventes_brutes: true
+  output:
+    regime_ventes_brutes: false
+    # 24,000 x 15% + 36,000 x 20% + 16,000 x 25% = 3,600 + 7,200 + 4,000
+    impot_benefices_bareme: 14800
+    # 2.5% x 800,000 - 14,800
+    impot_minimum_alternatif: 5200
+    impot_benefices_entreprise: 20000

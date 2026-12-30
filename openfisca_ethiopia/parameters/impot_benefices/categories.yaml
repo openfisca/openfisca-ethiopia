@@ -1,0 +1,83 @@
+description: Categories of taxpayers, thresholds of annual turnover
+metadata:
+  documentation: >-
+    A body (a company under Regulation 78/2002) is always in category A. Another person is in category A from the
+    threshold of category A, in category B from the threshold of category B, in category C below it. Under
+    Regulation 78/2002 a turnover of exactly 100,000 birr stays in category C ("over birr 100,000" for B, "upto
+    Birr 100,000" for C; the English text prints "1000,000", in words "one hundred thousand"): seuil_b_inclus is
+    0. Proclamation 1395/2025 abolishes category C: every person other than a body below 2,000,000 birr is in
+    category B (no seuil_b).
+seuil_a:
+  description: Annual turnover from which a person other than a body is a category A taxpayer
+  metadata:
+    unit: currency-ETB
+    reference:
+      2002-07-08:
+        title: >-
+          Council of Ministers Income Tax Regulations No. 78/2002, art. 18(1)(b) ("an annual turnover of Birr
+          500,000 ... or more"), issued under 286/2002, art. 2(16) — Federal Negarit Gazeta, 8th Year No. 37,
+          19 July 2002, p. 1916
+        href: https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf
+      2016-07-08:
+        title: >-
+          Federal Income Tax Proclamation No. 979/2016, art. 3(1)(a) ("annual gross income of Birr 1,000,000 or
+          more") — Federal Negarit Gazette, 22nd Year No. 104, 18 August 2016
+        href: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+      2025-07-08:
+        title: >-
+          Income Tax (Amendment) Proclamation No. 1395/2025, art. 2(2), new art. 3(1)(a) ("Any other person whose
+          annual turnover Birr 2,000,000 (two million birr) or exceeds") — Federal Negarit Gazette, 31st Year No. 64, 1 September 2025, p. 19140
+        href: https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf
+  values:
+    2002-07-08:
+      value: 500000
+    2016-07-08:
+      value: 1000000
+    2025-07-08:
+      value: 2000000
+seuil_b:
+  description: Annual turnover from which a person other than a body is a category B taxpayer
+  metadata:
+    unit: currency-ETB
+    reference:
+      2002-07-08:
+        title: >-
+          Council of Ministers Income Tax Regulations No. 78/2002, art. 18(2)-(3) (B: "annual turnover of over birr
+          100,000"; C: "upto Birr 1000,000 (one hundred thousand Birr)") — Federal Negarit Gazeta, 8th Year No. 37,
+          19 July 2002, p. 1916-1917
+        href: https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf
+      2016-07-08:
+        title: >-
+          Federal Income Tax Proclamation No. 979/2016, art. 3(1)(b)-(c) (B: "Birr 500,000 or more but less than
+          1,000,000"; C: "less than Birr 500,000") — Federal Negarit Gazette, 22nd Year No. 104, 18 August 2016
+        href: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+      2025-07-08:
+        title: >-
+          Income Tax (Amendment) Proclamation No. 1395/2025, art. 2(2), new art. 3(1)(b), category C abolished —
+          Federal Negarit Gazette, 31st Year No. 64, 1 September 2025, p. 19140
+        href: https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf
+  values:
+    2002-07-08:
+      value: 100000
+    2016-07-08:
+      value: 500000
+    2025-07-08:
+      value: null
+seuil_b_inclus:
+  description: Whether a turnover equal to the threshold of category B is in category B (1) or in category C (0)
+  metadata:
+    unit: /1
+    reference:
+      2002-07-08:
+        title: Council of Ministers Income Tax Regulations No. 78/2002, art. 18(2) ("over birr 100,000")
+        href: https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf
+      2016-07-08:
+        title: Federal Income Tax Proclamation No. 979/2016, art. 3(1)(b) ("Birr 500,000 or more")
+        href: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+  values:
+    2002-07-08:
+      value: 0
+    2016-07-08:
+      value: 1
+    2025-07-08:
+      value: null
