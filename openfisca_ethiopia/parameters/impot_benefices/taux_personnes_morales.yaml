@@ -1,0 +1,22 @@
+description: Rate of the tax on the taxable business income of a body
+metadata:
+  unit: /1
+  reference:
+    2002-07-08:
+      title: >-
+        Income Tax Proclamation No. 286/2002, art. 19(1) (bodies: 30%), applicable to income derived from 1 Hamle 1994 E.C. =
+        8 July 2002 (art. 120) — Federal Negarit Gazeta, 8th Year No. 34, 4 July 2002, p. 1875-1876
+      href: https://justice.gov.et/en/law/income-tax-proclamation/
+    2016-07-08:
+      title: >-
+        Federal Income Tax Proclamation No. 979/2016, art. 19(1) (bodies: 30%), applicable to income derived as of 8 July 2016
+        (art. 102) — Federal Negarit Gazette, 22nd Year No. 104, 18 August 2016
+      href: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+  documentation: >-
+    Unchanged by the Income Tax (Amendment) Proclamation No. 1395/2025 (art. 19(1) not amended). The 25% rate of
+    licensees and petroleum contractors (979/2016, art. 37(3)) is not entered.
+values:
+  2002-07-08:
+    value: 0.30
+  2016-07-08:
+    value: 0.30

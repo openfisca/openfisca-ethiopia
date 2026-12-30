@@ -1,0 +1,19 @@
+description: Alternative minimum tax, share of the annual turnover
+metadata:
+  unit: /1
+  reference:
+    2025-07-08:
+      title: >-
+        Income Tax (Amendment) Proclamation No. 1395/2025, art. 2(11), new art. 23 (minimum tax of "2.5% of the
+        turnover of a body or person", reduced by the business income tax of art. 18 paid in the tax year; not
+        applicable under the gross revenue tax regime of art. 49), applicable "on income tax to be collected as of
+        July 8, 2025" (art. 4(1)) — Federal Negarit Gazette, 31st Year No. 64, 1 September 2025, p. 19149-19151 and 19179-19180
+      href: https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf
+  documentation: >-
+    Banks pay it on their net banking income, insurers on their gross premium income, price-regulated persons on
+    their commission (art. 23(2)(b)-(d)): the user enters that base as the turnover. The credit carried forward up
+    to five years (art. 23(5)) and the exemptions of entities under liquidation or debt restructuring (art. 23(6))
+    are not modelled.
+values:
+  2025-07-08:
+    value: 0.025

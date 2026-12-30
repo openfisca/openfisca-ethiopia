@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.6.0
+
+* Tax on business income (Schedule C), annual, on a tax year beginning on 8 July (period "year:YYYY-07"):
+  30% for a body; annual schedule of the other persons (286/2002, art. 19; 979/2016, art. 19(2); 1395/2025,
+  new art. 19(2)); categories A/B/C of taxpayers (Regulation 78/2002, art. 18; 979/2016, art. 3; 1395/2025, new
+  art. 3, category C abolished); from 8 July 2025, alternative minimum tax of 2.5% of the turnover (new art. 23)
+  and tax on annual gross sales of category B taxpayers (new art. 50, rate of the bracket applied to the whole
+  gross receipts). Variables personne_morale, chiffre_affaires_entreprise, benefice_imposable_entreprise,
+  exclu_impot_ventes_brutes, categorie_contribuable, impot_benefices_bareme, regime_ventes_brutes,
+  impot_ventes_brutes, impot_minimum_alternatif, impot_benefices_entreprise.
+* Not modelled: presumptive assessment of category C (Regulations 78/2002 and 410/2017), mining and petroleum
+  rate, windfall profits tax, credit of the minimum tax.
+* 11 tests, computed by hand.
+
 ## 0.5.0
 
 * Value added tax borne by households (Proclamations 285/2002 and 1341/2024, Directive No. 1021/2024):
