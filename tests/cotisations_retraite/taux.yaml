@@ -1,0 +1,128 @@
+# Cotisations de retraite (345/2003, 714/2011, 715/2011, 1267/2022, 1268/2022), taux × salaire du mois.
+# Taux lus le 12 du mois grégorien (openfisca_ethiopia.dates). Calculs à la main en commentaire.
+
+- name: Proclamation 345/2003, civil service
+  period: 2005-01
+  input:
+    salaire: 1000
+    regime_retraite: fonction_publique_civile
+  output:
+    # 6% and 4% of 1,000
+    cotisation_retraite_employeur: 60
+    cotisation_retraite_salarie: 40
+
+- name: Proclamation 345/2003, military and police
+  period: 2005-01
+  input:
+    salaire: 1000
+    regime_retraite: militaires_police
+  output:
+    # 16% and 4% of 1,000
+    cotisation_retraite_employeur: 160
+    cotisation_retraite_salarie: 40
+
+- name: Private organisation before 8 July 2011, no rate
+  period: 2011-06
+  input:
+    salaire: 2000
+    regime_retraite: prive
+  output:
+    cotisation_retraite_employeur: 0
+    cotisation_retraite_salarie: 0
+
+- name: Civil service in June 2011, still Proclamation 345/2003 on the 12th
+  period: 2011-06
+  input:
+    salaire: 2000
+    regime_retraite: fonction_publique_civile
+  output:
+    # 6% and 4% of 2,000 (714/2011 in force on 24 June)
+    cotisation_retraite_employeur: 120
+    cotisation_retraite_salarie: 80
+
+- name: Proclamation 714/2011, first year, civil service
+  period: 2011-07
+  input:
+    salaire: 2000
+    regime_retraite: fonction_publique_civile
+  output:
+    # 7% and 5% of 2,000
+    cotisation_retraite_employeur: 140
+    cotisation_retraite_salarie: 100
+
+- name: Proclamation 715/2011, first month of private contributions (from 8 July 2011)
+  period: 2011-07
+  input:
+    salaire: 2000
+    regime_retraite: prive
+  output:
+    # 7% and 5% of 2,000
+    cotisation_retraite_employeur: 140
+    cotisation_retraite_salarie: 100
+
+- name: Proclamation 714/2011, second year, civil service
+  period: 2012-07
+  input:
+    salaire: 2000
+    regime_retraite: fonction_publique_civile
+  output:
+    # 8% and 6% of 2,000
+    cotisation_retraite_employeur: 160
+    cotisation_retraite_salarie: 120
+
+- name: Proclamation 715/2011, third year, private
+  period: 2013-07
+  input:
+    salaire: 2000
+    regime_retraite: prive
+  output:
+    # 9% and 7% of 2,000
+    cotisation_retraite_employeur: 180
+    cotisation_retraite_salarie: 140
+
+- name: Proclamation 714/2011, target rates, military and police
+  period: 2014-07
+  input:
+    salaire: 2000
+    regime_retraite: militaires_police
+  output:
+    # 25% and 7% of 2,000
+    cotisation_retraite_employeur: 500
+    cotisation_retraite_salarie: 140
+
+- name: March 2022, Proclamation 1267/2022 not yet in force on the 12th
+  period: 2022-03
+  input:
+    salaire: 2000
+    regime_retraite: militaires_police
+  output:
+    # 25% of 2,000 (1267/2022 in force on 18 March)
+    cotisation_retraite_employeur: 500
+
+- name: Proclamation 1267/2022, military and police at 33%
+  period: 2022-04
+  input:
+    salaire: 2000
+    regime_retraite: militaires_police
+  output:
+    # 33% and 7% of 2,000
+    cotisation_retraite_employeur: 660
+    cotisation_retraite_salarie: 140
+
+- name: Proclamation 1268/2022, private organisation
+  period: 2022-04
+  input:
+    salaire: 5000
+    regime_retraite: prive
+  output:
+    # 11% and 7% of 5,000
+    cotisation_retraite_employeur: 550
+    cotisation_retraite_salarie: 350
+
+- name: Not covered by a federal scheme
+  period: 2022-04
+  input:
+    salaire: 5000
+  output:
+    cotisation_retraite_employeur: 0
+    cotisation_retraite_salarie: 0

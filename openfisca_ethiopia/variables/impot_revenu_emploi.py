@@ -75,17 +75,6 @@ class revenu_emploi_mois_fiscal(Variable):
         return revenu
 
 
-class cotisation_retraite_employeur(Variable):
-    value_type = float
-    entity = Person
-    definition_period = MONTH
-    label = (
-        "Employer's contribution to a pension, provident or other retirement fund for the employee (birr); "
-        "on the month of Nehassie, contributions of Nehassie and Pagumen"
-    )
-    reference = "Federal Income Tax Proclamation No. 979/2016, art. 65(1)(c)"
-
-
 class cotisation_retraite_employeur_imposable(Variable):
     value_type = float
     entity = Person

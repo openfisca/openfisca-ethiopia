@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0
+
+* Contributions to the federal pension schemes (Proclamations 345/2003, 714/2011 with its steps of 2011-2014,
+  715/2011 from 8 July 2011, 1267/2022 and 1268/2022): parameters cotisations_retraite (civil service, military
+  and police, private; employer and employee), variables regime_retraite, cotisation_retraite_salarie.
+* cotisation_retraite_employeur now has a formula (rate x salaire); it can still be entered directly. Read
+  literally, 979/2016, art. 65(1)(c) makes the military and police employer's 33% taxable above 15% of the
+  employment income.
+* 16 tests, computed by hand.
+
 ## 0.3.0
 
 * Exempt allowances (Directive No. 200/2013, from 9 April 2019): itinerant and home-workplace transport, per diem
