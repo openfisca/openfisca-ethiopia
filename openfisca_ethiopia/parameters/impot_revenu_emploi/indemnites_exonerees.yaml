@@ -1,0 +1,126 @@
+description: Exempt allowances of employees, caps of the Minister of Finance's Directive No. 200/2013
+metadata:
+  reference:
+    2019-04-09:
+      title: >-
+        Directive No. 200/2013 on the implementation of income exempt from income tax, issued by the Minister of
+        Finance under the Federal Income Tax Proclamation No. 979/2016, art. 65(1)(a) and 99(2); signed in Addis
+        Ababa on 20 Megabit 2011 E.C. (29 March 2019), in force from 1 Miyazia 2011 E.C. (9 April 2019, art. 14);
+        not published in the Federal Negarit Gazette. Repeals the ERCA directives 21/2001 and 102/2007 (art. 13)
+      href: https://www.mofed.gov.et/media/filer_public/ff/4f/ff4f4681-0fe3-4516-8410-59fcad523b7d/200_kagabi_gebere_natzaa_yatadaragu_gabiwoce_afatsaatsame_mamariyaa_quthere_1-2011.pdf
+  documentation: >-
+    Amharic text of the Ministry of Finance, read by an agent (translation to be checked by a speaker). "Salary"
+    (art. 3(a)) is the pay of the position, excluding allowances and benefits. The allowance paid above the cap is
+    taxable (art. 11). Before 9 April 2019 the caps were set by the ERCA directives 21/2001 and 102/2007, not read.
+    Values as in the Ethiopia policy guide (dispositifs/indemnites-exonerees.yml, step dir-200-2013, verified).
+transport_itinerant:
+  description: Transport allowance (and fuel paid in cash) of an employee whose work requires moving from place to place
+  part_salaire:
+    description: Cap, share of the total monthly salary
+    reference: Directive No. 200/2013, art. 5(1)-(2)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.25
+  plafond:
+    description: Cap in birr per month, applying in any case
+    reference: Directive No. 200/2013, art. 5(1)-(2)
+    unit: currency-ETB
+    values:
+      2019-04-09:
+        value: 2200
+transport_domicile_travail:
+  description: Transport allowance (or fuel paid in cash) between home and workplace, cap in birr per month
+  reference: Directive No. 200/2013, art. 5(3)-(4), whether or not the employer provides a transport service
+  unit: currency-ETB
+  values:
+    2019-04-09:
+      value: 600
+per_diem:
+  description: Daily per diem for travel in the country beyond 25 km from the town of the usual place of work
+  general_birr:
+    description: Cap per day, birr (the higher of this amount and the share of the salary)
+    reference: Directive No. 200/2013, art. 6(1)(a)
+    unit: currency-ETB
+    values:
+      2019-04-09:
+        value: 500
+  general_part_salaire:
+    description: Cap per day, share of the monthly salary
+    reference: Directive No. 200/2013, art. 6(1)(a)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.04
+  repas_birr:
+    description: Cap per day when lodging is reimbursed on receipt (meals and incidentals only), birr
+    reference: Directive No. 200/2013, art. 6(1)(b)
+    unit: currency-ETB
+    values:
+      2019-04-09:
+        value: 300
+  repas_part_salaire:
+    description: Cap per day when lodging is reimbursed on receipt, share of the monthly salary
+    reference: Directive No. 200/2013, art. 6(1)(b)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.025
+  dirigeant_birr:
+    description: Cap per day for a manager or deputy manager, birr
+    reference: Directive No. 200/2013, art. 6(1)(c)
+    unit: currency-ETB
+    values:
+      2019-04-09:
+        value: 1000
+  dirigeant_part_salaire:
+    description: Cap per day for a manager or deputy manager, share of the monthly salary
+    reference: Directive No. 200/2013, art. 6(1)(c)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.05
+  dirigeant_repas_birr:
+    description: Cap per day for a manager or deputy manager when lodging is reimbursed on receipt, birr
+    reference: Directive No. 200/2013, art. 6(1)(d)
+    unit: currency-ETB
+    values:
+      2019-04-09:
+        value: 600
+  dirigeant_repas_part_salaire:
+    description: Cap per day for a manager or deputy manager when lodging is reimbursed on receipt, share of the monthly salary
+    reference: Directive No. 200/2013, art. 6(1)(d)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.03
+penibilite_conditions:
+  description: Allowance for hazardous working conditions, cap as a share of the monthly salary by degree of harm
+  faible:
+    description: Working conditions causing low harm
+    reference: Directive No. 200/2013, art. 8(3)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.25
+  moyen:
+    description: Working conditions causing medium harm
+    reference: Directive No. 200/2013, art. 8(3)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.40
+  eleve:
+    description: Working conditions causing high harm
+    reference: Directive No. 200/2013, art. 8(3)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.60
+  sans_preuve:
+    description: Degree of harm not evidenced or not measurable
+    reference: Directive No. 200/2013, art. 8(4)
+    unit: /1
+    values:
+      2019-04-09:
+        value: 0.25

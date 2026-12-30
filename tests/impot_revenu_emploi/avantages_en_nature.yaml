@@ -1,0 +1,97 @@
+# Avantages en nature (règlement 410/2017, revenus perçus à compter du 8 juillet 2016) et plafond de l'impôt
+# sur ces avantages à 10 % du salaire (art. 19). Calculs à la main en commentaire.
+
+- name: Vehicle, business use and employee's payment deducted
+  period: 2020-03
+  input:
+    vehicule_cout: 1200000
+    vehicule_part_usage_professionnel: 0.2
+    vehicule_paiement_salarie: 500
+  output:
+    # 1,200,000 x 5% / 12 = 5,000; x (1 - 0.2) = 4,000; - 500
+    avantage_vehicule: 3500
+
+- name: Vehicle held for more than five years
+  period: 2020-03
+  input:
+    vehicule_cout: 1200000
+    vehicule_detenu_plus_5_ans: true
+  output:
+    # 50% x 1,200,000 x 5% / 12
+    avantage_vehicule: 2500
+
+- name: Vehicle provided for half of the month
+  period: 2020-03
+  input:
+    vehicule_cout: 480000
+    vehicule_part_mois_non_fourni: 0.5
+  output:
+    # 480,000 x 5% / 12 = 2,000; x 0.5
+    avantage_vehicule: 1000
+
+- name: Goods sold by the employer to customers, 75% of the normal price
+  period: 2020-03
+  input:
+    biens_services_prix_vente_normal: 2000
+    biens_services_paiement_salarie: 300
+  output:
+    # 75% x 2,000 - 300
+    avantage_biens_services: 1200
+
+- name: Goods not sold to customers, cost to the employer
+  period: 2020-03
+  input:
+    biens_services_cout_employeur: 800
+  output:
+    avantage_biens_services: 800
+
+- name: Discounted interest loan
+  period: 2020-03
+  input:
+    pret_interets_taux_marche: 900
+    pret_interets_payes: 300
+  output:
+    avantage_pret_taux_reduit: 600
+
+- name: Tax on fringe benefits capped at 10% of the salary
+  period: 2020-03
+  input:
+    salaire: 10000
+    autres_avantages_en_nature: 10000
+  output:
+    revenu_emploi: 20000
+    # tax on 20,000 = 5,500; tax on 10,000 = 105 + 232.5 + 410 + 637.5 + 2,200 x 30% = 2,045;
+    # 5,500 - 2,045 = 3,455 > 10% x 10,000 = 1,000: tax = 2,045 + 1,000
+    impot_revenu_emploi: 3045
+
+- name: Tax on fringe benefits below the cap
+  period: 2020-03
+  input:
+    salaire: 10000
+    autres_avantages_en_nature: 1000
+  output:
+    # tax on 11,000 = 2,045 + 900 x 30% + 100 x 35% = 2,350; 2,350 - 2,045 = 305 <= 1,000
+    impot_revenu_emploi: 2350
+
+- name: Proclamation 1395/2025, salary, other income and vehicle, cap binding
+  period: 2026-01
+  input:
+    salaire: 8000
+    autres_revenus_emploi: 1000
+    vehicule_cout: 1200000
+  output:
+    # 8,000 + 1,000 + 5,000
+    revenu_emploi: 14000
+    # tax on 14,000 = 300 + 600 + 750 + 4,000 x 30% = 2,850; tax on 9,000 = 300 + 600 + 2,000 x 25% = 1,400;
+    # 1,450 > 10% x 8,000 = 800: tax = 1,400 + 800
+    impot_revenu_emploi: 2200
+
+- name: Before Regulation 410/2017 applies, fringe benefits not modelled
+  period: 2010-01
+  input:
+    salaire: 1000
+    autres_avantages_en_nature: 1000
+  output:
+    avantages_en_nature: 0
+    # tax on 1,000 under 286/2002
+    impot_revenu_emploi: 102.5
