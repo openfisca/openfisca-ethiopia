@@ -1,0 +1,85 @@
+# Agrégation de Nehassie et Pagumen (286/2002, art. 10(2) ; 979/2016, art. 10(4)) et plafond d'exonération de
+# la cotisation de retraite de l'employeur (286/2002, art. 13(b) ; 979/2016, art. 65(1)(c)). Calculs à la main
+# en commentaire, barèmes de tests/impot_revenu_emploi/bareme.yaml.
+
+- name: Proclamation 979/2016, Nehassie and Pagumen taxed as one month
+  period: 2020-08
+  input:
+    revenu_emploi: 1000
+    revenu_emploi_pagumen: 200
+  output:
+    revenu_emploi_mois_fiscal: 1200
+    # (1,200 - 600) x 10% = 60, against 40 + 0 if the two months were taxed apart
+    impot_revenu_emploi: 60
+
+- name: Pagumen income entered on another month is ignored
+  period: 2020-03
+  input:
+    revenu_emploi: 1000
+    revenu_emploi_pagumen: 200
+  output:
+    revenu_emploi_mois_fiscal: 1000
+    # (1,000 - 600) x 10%
+    impot_revenu_emploi: 40
+
+- name: Proclamation 286/2002, Nehassie and Pagumen taxed as one month
+  period: 2010-08
+  input:
+    revenu_emploi: 1000
+    revenu_emploi_pagumen: 300
+  output:
+    # (650 - 150) x 10% + (1,300 - 650) x 15% = 50 + 97.5
+    impot_revenu_emploi: 147.5
+
+- name: Proclamation 1395/2025, Nehassie and Pagumen taxed as one month
+  period: 2025-08
+  input:
+    revenu_emploi: 5000
+    revenu_emploi_pagumen: 1000
+  output:
+    # 2,000 x 15% + (6,000 - 4,000) x 20% = 300 + 400
+    impot_revenu_emploi: 700
+
+- name: Proclamation 979/2016, employer's contribution within the 15% cap
+  period: 2020-03
+  input:
+    revenu_emploi: 5000
+    cotisation_retraite_employeur: 550
+  output:
+    # 550 <= 15% x 5,000 = 750: exempt; tax as on 5,000 birr
+    cotisation_retraite_employeur_imposable: 0
+    impot_revenu_emploi: 697.5
+
+- name: Proclamation 979/2016, employer's contribution above the 15% cap
+  period: 2020-03
+  input:
+    revenu_emploi: 5000
+    cotisation_retraite_employeur: 1000
+  output:
+    # 1,000 - 15% x 5,000 = 250 taxable
+    cotisation_retraite_employeur_imposable: 250
+    revenu_emploi_imposable: 5250
+    # 1,050 x 10% + 1,550 x 15% + (5,250 - 3,200) x 20% = 105 + 232.5 + 410
+    impot_revenu_emploi: 747.5
+
+- name: Proclamation 286/2002, employer's contribution above the 15% cap
+  period: 2010-01
+  input:
+    revenu_emploi: 1000
+    cotisation_retraite_employeur: 200
+  output:
+    # 200 - 15% x 1,000 = 50 taxable; (650 - 150) x 10% + (1,050 - 650) x 15% = 50 + 60
+    cotisation_retraite_employeur_imposable: 50
+    impot_revenu_emploi: 110
+
+- name: Proclamation 1395/2025, cap applied to Nehassie and Pagumen aggregated
+  period: 2025-08
+  absolute_error_margin: 0.01  # float32
+  input:
+    revenu_emploi: 5000
+    revenu_emploi_pagumen: 1000
+    cotisation_retraite_employeur: 1000
+  output:
+    # 1,000 - 15% x 6,000 = 100 taxable; 2,000 x 15% + (6,100 - 4,000) x 20% = 300 + 420
+    cotisation_retraite_employeur_imposable: 100
+    impot_revenu_emploi: 720
