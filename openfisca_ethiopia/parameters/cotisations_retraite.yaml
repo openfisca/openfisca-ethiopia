@@ -1,0 +1,239 @@
+description: Contributions to the federal pension schemes, share of the salary
+metadata:
+  documentation: >-
+    The salary is the monthly salary for regular working hours, before deduction of income tax or any other
+    amount (1267/2022, art. 2(16); 1268/2022, art. 2(7); 345/2003, art. 2(12)). The step dates of 2012-2014 count
+    years from the effective date of the 2011 Proclamations, 24 June 2011; neither text refers to the fiscal year.
+    The amendments 424/2004, 633/2009, 907/2015 and 908/2015 leave the rates unchanged. Before 8 June 2003
+    (Proclamations 209/1963 and 199/1963) and, for private organisations, before 8 July 2011, no rate is entered.
+    Values and sources as in the Ethiopia policy guide (dispositifs/cotisations-retraite.yml, verified); the
+    texts were read again on 30/12/2026 (714/2011 PDF p. 28, 715/2011 PDF p. 25, by eye; 1267/2022, 1268/2022 and
+    345/2003, text layer).
+fonction_publique_civile:
+  description: Civil service pension fund
+  employeur:
+    description: Employer's contribution (public office or private employer)
+    metadata:
+      unit: /1
+      reference:
+        2003-06-08:
+          title: >-
+            Public Servants' Pensions Proclamation No. 345/2003, art. 5(1), in force on 8 June 2003 (art. 56) — Federal Negarit Gazeta, 9th Year No. 65, 8 June 2003, p. 2211
+          href: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
+        2011-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 10(1) and 59(2)(b), first year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2012-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 59(2)(b), second year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2013-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 59(2)(b), third year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2014-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 10(1) and 59(2)(b), from the fourth year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2022-03-18:
+          title: >-
+            Public Servants' Pension Proclamation No. 1267/2022, art. 10(1), in force on publication (art. 64) — Federal Negarit Gazette, 28th Year No. 15, 18 March 2022, p. 14022-14023
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation/
+    values:
+      2003-06-08:
+        value: 0.06
+      2011-06-24:
+        value: 0.07
+      2012-06-24:
+        value: 0.08
+      2013-06-24:
+        value: 0.09
+      2014-06-24:
+        value: 0.11
+      2022-03-18:
+        value: 0.11
+  salarie:
+    description: Employee's contribution
+    metadata:
+      unit: /1
+      reference:
+        2003-06-08:
+          title: >-
+            Public Servants' Pensions Proclamation No. 345/2003, art. 5(2), in force on 8 June 2003 (art. 56) — Federal Negarit Gazeta, 9th Year No. 65, 8 June 2003, p. 2211
+          href: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
+        2011-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 10(2) and 59(2)(a), first year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2012-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 59(2)(a), second year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2013-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 10(2) and 59(2)(a), from the third year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2022-03-18:
+          title: >-
+            Public Servants' Pension Proclamation No. 1267/2022, art. 10(2), in force on publication (art. 64) — Federal Negarit Gazette, 28th Year No. 15, 18 March 2022, p. 14022-14023
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation/
+    values:
+      2003-06-08:
+        value: 0.04
+      2011-06-24:
+        value: 0.05
+      2012-06-24:
+        value: 0.06
+      2013-06-24:
+        value: 0.07
+      2022-03-18:
+        value: 0.07
+militaires_police:
+  description: Military and police service pension fund
+  employeur:
+    description: Employer's contribution (public office or private employer)
+    metadata:
+      unit: /1
+      reference:
+        2003-06-08:
+          title: >-
+            Public Servants' Pensions Proclamation No. 345/2003, art. 6(1), in force on 8 June 2003 (art. 56) — Federal Negarit Gazeta, 9th Year No. 65, 8 June 2003, p. 2211
+          href: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
+        2011-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 11(1) and 59(2)(c), first year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2012-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 59(2)(c), second year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2013-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 59(2)(c), third year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2014-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 11(1) and 59(2)(c), from the fourth year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2022-03-18:
+          title: >-
+            Public Servants' Pension Proclamation No. 1267/2022, art. 11(1), in force on publication (art. 64) — Federal Negarit Gazette, 28th Year No. 15, 18 March 2022, p. 14022-14023
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation/
+    values:
+      2003-06-08:
+        value: 0.16
+      2011-06-24:
+        value: 0.18
+      2012-06-24:
+        value: 0.2
+      2013-06-24:
+        value: 0.22
+      2014-06-24:
+        value: 0.25
+      2022-03-18:
+        value: 0.33
+  salarie:
+    description: Employee's contribution
+    metadata:
+      unit: /1
+      reference:
+        2003-06-08:
+          title: >-
+            Public Servants' Pensions Proclamation No. 345/2003, art. 6(2), in force on 8 June 2003 (art. 56) — Federal Negarit Gazeta, 9th Year No. 65, 8 June 2003, p. 2211
+          href: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
+        2011-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 11(2) and 59(2)(a), first year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2012-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 59(2)(a), second year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2013-06-24:
+          title: >-
+            Public Servants' Pension Proclamation No. 714/2011, art. 11(2) and 59(2)(a), from the third year, in force on publication (art. 63); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 78, 24 June 2011, p. 5944-5945 and 5966
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+        2022-03-18:
+          title: >-
+            Public Servants' Pension Proclamation No. 1267/2022, art. 11(2), in force on publication (art. 64) — Federal Negarit Gazette, 28th Year No. 15, 18 March 2022, p. 14022-14023
+          href: https://justice.gov.et/en/law/public-servants-pension-proclamation/
+    values:
+      2003-06-08:
+        value: 0.04
+      2011-06-24:
+        value: 0.05
+      2012-06-24:
+        value: 0.06
+      2013-06-24:
+        value: 0.07
+      2022-03-18:
+        value: 0.07
+prive:
+  description: Private organisation employees' pension fund
+  employeur:
+    description: Employer's contribution (public office or private employer)
+    metadata:
+      unit: /1
+      reference:
+        2011-07-08:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 10(1) and 57(2)(b), first year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2012-06-24:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 57(2)(b), second year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2013-06-24:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 57(2)(b), third year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2014-06-24:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 10(1) and 57(2)(b), from the fourth year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2022-03-18:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 1268/2022, art. 10(1), in force on publication (art. 63) — Federal Negarit Gazette, 28th Year No. 16, 18 March 2022, p. 14067
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation/
+    values:
+      2011-07-08:
+        value: 0.07
+      2012-06-24:
+        value: 0.08
+      2013-06-24:
+        value: 0.09
+      2014-06-24:
+        value: 0.11
+      2022-03-18:
+        value: 0.11
+  salarie:
+    description: Employee's contribution
+    metadata:
+      unit: /1
+      reference:
+        2011-07-08:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 10(2) and 57(2)(a), first year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2012-06-24:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 57(2)(a), second year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2013-06-24:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 715/2011, art. 10(2) and 57(2)(a), from the third year; payment of contributions from 8 July 2011 (art. 57(6)(a)); rates reached in steps, the years counted from the effective date (24 June 2011) — Federal Negarit Gazeta No. 79, 24 June 2011, p. 5974 and 5993
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+        2022-03-18:
+          title: >-
+            Private Organization Employees' Pension Proclamation No. 1268/2022, art. 10(2), in force on publication (art. 63) — Federal Negarit Gazette, 28th Year No. 16, 18 March 2022, p. 14067
+          href: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation/
+    values:
+      2011-07-08:
+        value: 0.05
+      2012-06-24:
+        value: 0.06
+      2013-06-24:
+        value: 0.07
+      2022-03-18:
+        value: 0.07
