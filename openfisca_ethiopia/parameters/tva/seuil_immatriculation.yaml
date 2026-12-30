@@ -1,0 +1,29 @@
+description: Threshold of compulsory VAT registration, taxable transactions over 12 months
+metadata:
+  unit: currency-ETB
+  reference:
+    2003-01-15:
+      title: >-
+        Value Added Tax Proclamation No. 285/2002, art. 16(1) ("taxable transactions the total value of which
+        exceeded 500,000 Birr"), the Minister may change it by directive (art. 16(2)), in force on 15 January 2003
+        (art. 66) — Federal Negarit Gazeta, 8th Year No. 33, 4 July 2002, p. 1845
+      href: https://justice.gov.et/en/law/value-added-tax-proclamation/
+    2024-08-21:
+      title: >-
+        Value Added Tax Proclamation No. 1341/2024, art. 12(2) ("The registration threshold is 2,000,000 Birr or
+        such other amount as specified in the Directive to be issued by the Ministry"), in force on its approval by
+        the House (art. 75; date of publication taken) — Federal Negarit Gazeta, 30th Year No. 61, 21 August 2024,
+        p. 15998; kept at 2,000,000 birr of taxable and exempt supplies by the Value Added Tax (Amendment)
+        Regulation No. 596/2026, new art. 4 — Federal Negarit Gazeta, 33rd Year No. 2, 27 October 2026
+      href: https://justice.gov.et/en/law/value-added-tax-proclamation-2/
+  documentation: >-
+    A parameter only: the model has no firm and does not use it in a formula; it bounds the share of household
+    purchases made from registered sellers, which the user enters through the classification of expenditure.
+    A threshold of 1,000,000 birr from 8 February 2018 (circular T/K/Q 5/165 of the Ministry of Finance and
+    Economic Development, December 2017) is reported by secondary sources only; its text has not been found, and the
+    500,000 birr written in the law are kept until 2024.
+values:
+  2003-01-15:
+    value: 500000
+  2024-08-21:
+    value: 2000000

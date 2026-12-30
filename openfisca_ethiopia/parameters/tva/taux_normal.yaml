@@ -1,0 +1,24 @@
+description: Standard rate of value added tax, share of the value excluding the tax
+metadata:
+  unit: /1
+  reference:
+    2003-01-15:
+      title: >-
+        Value Added Tax Proclamation No. 285/2002, art. 7(1) ("at the rate of 15 percent of the value of— (a) every
+        taxable transaction by a registered person; and (b) every import of goods, other than an exempt import"), in
+        force on 15 January 2003 (art. 66) — Federal Negarit Gazeta, 8th Year No. 33, 4 July 2002, p. 1838 and 1866
+      href: https://justice.gov.et/en/law/value-added-tax-proclamation/
+    2024-08-21:
+      title: >-
+        Value Added Tax Proclamation No. 1341/2024, art. 8(2)(b) ("in any other case 15 percent"), in force on its
+        approval by the House of Peoples' Representatives (art. 75; day not identified, date of publication taken)
+        — Federal Negarit Gazeta, 30th Year No. 61, 21 August 2024, p. 15996 and 16085
+      href: https://justice.gov.et/en/law/value-added-tax-proclamation-2/
+  documentation: >-
+    The amendments 609/2008 and 1157/2019 leave the rate unchanged; no reduced rate exists besides the zero rate
+    (285/2002, art. 7(2); 1341/2024, art. 8(2)(a) and Schedule 1).
+values:
+  2003-01-15:
+    value: 0.15
+  2024-08-21:
+    value: 0.15

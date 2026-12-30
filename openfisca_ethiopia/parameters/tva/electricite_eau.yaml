@@ -1,0 +1,53 @@
+description: Exemption of the supply of electricity and water to households
+metadata:
+  documentation: >-
+    Under 285/2002 the supply of electricity, kerosene and water is exempt without limit (art. 8(2)(i)). Under
+    1341/2024, Schedule 2 exempts electricity and water (bottled water excluded) up to an amount set by directive;
+    Directive No. 1021/2024 sets it for domestic use at a monthly consumption of 200 kWh and 15 cubic metres, and
+    comes into force on its registration by the Ministry of Justice and posting (art. 3); the date on its cover,
+    5 September 2024 (30 Nehassie 2016 E.C.), is taken, as in the guide. Until then the exemption without limit is
+    kept. The consumption up to the ceiling is read as exempt and the excess as taxable ("the supply of electricity
+    and water ... in an amount to be determined by a directive ... shall be exempt", preamble of the Directive);
+    the other reading, the whole consumption taxable above the ceiling, is not modelled. Kerosene, which the
+    working translation of Schedule 2 (Amharic only) no longer lists, is left to the user's classification.
+plafond_electricite:
+  description: Monthly electricity consumption for domestic use exempt from VAT (kWh); none for an exemption without limit
+  metadata:
+    unit: kWh
+    reference:
+      2003-01-15:
+        title: >-
+          Value Added Tax Proclamation No. 285/2002, art. 8(2)(i) ("the supply of electricity, kerosene, and
+          water"), in force on 15 January 2003 — Federal Negarit Gazeta, 8th Year No. 33, 4 July 2002, p. 1840
+        href: https://justice.gov.et/en/law/value-added-tax-proclamation/
+      2024-09-05:
+        title: >-
+          Directive No. 1021/2024 to determine the amount of electricity and water consumption for domestic use
+          exempt from Value Added Tax, art. 2(1)(a) ("Monthly electricity consumption up to 200 kWh"), issued under
+          Proclamation 1341/2024, Schedule 2, art. 1(m); cover dated 30 Nehassie 2016 E.C. (5 September 2024)
+        href: https://justice.gov.et/en/directives/a-directive-to-provide-the-amount-of-electrcity-and-water-consumption-for-domestic-use-exempt-from-value-added-tax-directive-no-1021-2024/
+  values:
+    2003-01-15:
+      value: null
+    2024-09-05:
+      value: 200
+plafond_eau:
+  description: Monthly water consumption for domestic use exempt from VAT (cubic metres); none for an exemption without limit
+  metadata:
+    unit: m3
+    reference:
+      2003-01-15:
+        title: >-
+          Value Added Tax Proclamation No. 285/2002, art. 8(2)(i), in force on 15 January 2003 — Federal Negarit
+          Gazeta, 8th Year No. 33, 4 July 2002, p. 1840
+        href: https://justice.gov.et/en/law/value-added-tax-proclamation/
+      2024-09-05:
+        title: >-
+          Directive No. 1021/2024, art. 2(1)(b) ("Monthly water consumption up to 15 cubic meters (excluding bottled
+          water)"); cover dated 30 Nehassie 2016 E.C. (5 September 2024)
+        href: https://justice.gov.et/en/directives/a-directive-to-provide-the-amount-of-electrcity-and-water-consumption-for-domestic-use-exempt-from-value-added-tax-directive-no-1021-2024/
+  values:
+    2003-01-15:
+      value: null
+    2024-09-05:
+      value: 15
