@@ -1,0 +1,119 @@
+# TVA supportée par les ménages (285/2002, 1341/2024, directive 1021/2024). Dépenses TTC ; taxe = TTC x t / (1 + t).
+# Paramètres lus le 12 du mois grégorien (openfisca_ethiopia.dates). Calculs à la main en commentaire.
+
+- name: Standard rate under Proclamation 1341/2024
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11500
+  output:
+    # 11,500 x 0.15 / 1.15
+    tva_taux_normal: 1500
+
+- name: Standard rate under Proclamation 285/2002
+  period: 2010-06
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 2300
+  output:
+    # 2,300 x 0.15 / 1.15
+    tva_taux_normal: 300
+
+- name: No VAT before 15 January 2003 (sales tax not modelled)
+  period: 2002-12
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11500
+    consommation_electricite: 300
+    depenses_electricite: 630
+  output:
+    tva: 0
+
+- name: January 2003 read on the 12th, before the entry into force
+  period: 2003-01
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11500
+  output:
+    tva_taux_normal: 0
+
+- name: First month with VAT
+  period: 2003-02
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11500
+  output:
+    tva_taux_normal: 1500
+
+- name: Electricity exempt without limit under 285/2002
+  period: 2020-01
+  absolute_error_margin: 0.01
+  input:
+    consommation_electricite: 300
+    depenses_electricite: 600
+    consommation_eau: 20
+    depenses_eau: 200
+  output:
+    tva_electricite: 0
+    tva_eau: 0
+
+- name: Electricity still exempt without limit before Directive 1021/2024
+  period: 2024-08
+  absolute_error_margin: 0.01
+  input:
+    consommation_electricite: 300
+    depenses_electricite: 630
+  output:
+    tva_electricite: 0
+
+- name: Electricity above 200 kWh, Directive 1021/2024
+  period: 2024-09
+  absolute_error_margin: 0.01
+  input:
+    consommation_electricite: 300
+    depenses_electricite: 630
+  output:
+    # price 2 birr/kWh: 300 x 2 + 0.15 x 2 x 100 = 630; tax 0.15 x 2 x 100 = 30
+    # = 630 x 0.15 x 100 / (300 + 0.15 x 100)
+    tva_electricite: 30
+
+- name: Electricity up to 200 kWh exempt
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    consommation_electricite: 150
+    depenses_electricite: 300
+  output:
+    tva_electricite: 0
+
+- name: Water above 15 cubic metres, Directive 1021/2024
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    consommation_eau: 20
+    depenses_eau: 207.5
+  output:
+    # price 10 birr/m3: 20 x 10 + 0.15 x 10 x 5 = 207.5; tax 0.15 x 10 x 5 = 7.5
+    tva_eau: 7.5
+
+- name: No consumption, no tax
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    consommation_electricite: 0
+    depenses_electricite: 0
+  output:
+    tva_electricite: 0
+
+- name: Total VAT of the household
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 1150
+    consommation_electricite: 300
+    depenses_electricite: 630
+    consommation_eau: 20
+    depenses_eau: 207.5
+  output:
+    # 150 + 30 + 7.5
+    tva: 187.5

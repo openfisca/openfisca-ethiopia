@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0
+
+* Value added tax borne by households (Proclamations 285/2002 and 1341/2024, Directive No. 1021/2024):
+  parameters tva (standard rate 15% from 15 January 2003, registration threshold 500,000 then 2,000,000 birr,
+  monthly ceilings of exempt electricity and water from 5 September 2024); household variables
+  depenses_tva_taux_normal, consommation_electricite, depenses_electricite, consommation_eau, depenses_eau,
+  tva_taux_normal, tva_electricite, tva_eau and tva. Expenditure entered tax included; zero-rated and exempt
+  supplies are left to the user's classification. Proclamation 1341/2024 dated from its publication
+  (21 August 2024), the day of its approval by the House not being identified; the consumption above the ceilings
+  read as taxable, the part below staying exempt.
+* 12 tests, computed by hand.
+
 ## 0.4.0
 
 * Contributions to the federal pension schemes (Proclamations 345/2003, 714/2011 with its steps of 2011-2014,
