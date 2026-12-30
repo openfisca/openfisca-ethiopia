@@ -1,0 +1,33 @@
+description: Cap on the exempt employer's contribution to a pension, provident or retirement fund, share of the monthly employment income
+metadata:
+  unit: /1
+  reference:
+    2002-07-08:
+      title: >-
+        Income Tax Proclamation No. 286/2002, art. 13(b) (pension contribution, provident fund and all forms of
+        retirement benefits contributed by employers exempt "in an amount that does not exceed 15% (fifteen
+        percent) of the monthly salary of the employee"), applicable to income derived from 8 July 2002
+        (art. 120) — Federal Negarit Gazeta, 8th Year No. 34, 4 July 2002
+      href: https://justice.gov.et/en/law/income-tax-proclamation/
+    2016-07-08:
+      title: >-
+        Federal Income Tax Proclamation No. 979/2016, art. 65(1)(c) (contributions by an employer to a pension,
+        provident or other retirement fund exempt "provided the monthly total of contributions does not exceed 15%
+        of the monthly employment income of the employee"), applicable to income derived as of 8 July 2016
+        (art. 102) — Federal Negarit Gazette, 22nd Year No. 104, 18 August 2016; renumbered art. 68(1)(c),
+        unchanged, by the Income Tax (Amendment) Proclamation No. 1395/2025 (Federal Negarit Gazette,
+        31st Year No. 64, 1 September 2025)
+      href: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+  documentation: >-
+    The contribution above the cap is read as taxable employment income, the part below it staying exempt: this is
+    the wording of 286/2002 ("in an amount that does not exceed 15%") and the reading consistent with 979/2016,
+    art. 27(1)(c), which denies the employer a deduction only for the contributions "in excess of 15% of the
+    monthly employment income". The base is the monthly salary under 286/2002 and the monthly employment income
+    under 979/2016; the model applies the cap to the employment income of the month in both cases. Values and
+    sources as in the Ethiopia policy guide, Income tax volume (dispositifs/impot-revenu-salaires.yml, steps
+    proc-286-2002 and proc-979-2016, verified).
+values:
+  2002-07-08:
+    value: 0.15
+  2016-07-08:
+    value: 0.15
