@@ -17,8 +17,8 @@ DOCUMENTATION = """
     A person here stands for a business taxpayer, a body (personne_morale) or another person. The period is the
     tax year beginning on 8 July (1 Hamle), written "year:YYYY-07"; its parameters are read on 12 July
     (openfisca_ethiopia.dates). Not modelled: the presumptive assessment of category C taxpayers under Regulation
-    78/2002, art. 21 and the schedule of Regulation 410/2017 (their tax is computed here on the taxable income they
-    would declare), the 25% rate of mining licensees and petroleum contractors (979/2016, art. 37(3)), the tax on
+    78/2002, art. 21 and the schedule of Regulation 410/2017 (approximation: their tax is computed here with the
+    rate schedule on the taxable income they would declare), the 25% rate of mining licensees and petroleum contractors (979/2016, art. 37(3)), the tax on
     windfall profits (693/2010), the credit of the minimum tax (1395/2025, art. 23(5)).
     """
 
