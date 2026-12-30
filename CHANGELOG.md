@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.3.0
+
+* Exempt allowances (Directive No. 200/2013, from 9 April 2019): itinerant and home-workplace transport, per diem
+  (general, meals only, manager, public body), hazardous working conditions; excess taxable (art. 11). Variables
+  salaire, indemnite_*, per_diem*, dirigeant, degre_penibilite_conditions, indemnites_imposables.
+* Fringe benefits (Regulation No. 410/2017, from 8 July 2016): vehicle (art. 14), property or services (art. 16),
+  discounted interest loan (art. 12), other benefits valued by the user; cap of the tax on fringe benefits at 10%
+  of the salary (art. 19). Variables avantage_*, avantages_en_nature, autres_avantages_en_nature.
+* revenu_emploi is now the sum of salaire, autres_revenus_emploi, indemnites_imposables and avantages_en_nature
+  (it can still be entered directly).
+* Parameters of a monthly period read on its 12th day instead of the 8th, so that every Ethiopian month is matched
+  (openfisca_ethiopia.dates). 24 tests, computed by hand.
+
 ## 0.2.0
 
 * Aggregation of Nehassie and Pagumen into one tax month (286/2002, art. 10(2); 979/2016, art. 10(4)):

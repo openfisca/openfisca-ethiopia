@@ -1,0 +1,142 @@
+# Indemnités exonérées (directive 200/2013, en vigueur le 9 avril 2019) : excédent sur le plafond imposable
+# (art. 11). Calculs à la main en commentaire ; barème 979/2016 de tests/impot_revenu_emploi/bareme.yaml.
+
+- name: Itinerant transport within a quarter of the salary, excess taxed
+  period: 2020-03
+  input:
+    salaire: 6000
+    indemnite_transport_itinerant: 2000
+  output:
+    # cap min(6,000 / 4, 2,200) = 1,500; excess 500
+    indemnites_imposables: 500
+    revenu_emploi: 6500
+    # 105 + 232.5 + 2,050 x 20% + (6,500 - 5,250) x 25% = 105 + 232.5 + 410 + 312.5
+    impot_revenu_emploi: 1060
+
+- name: Itinerant transport capped at 2,200 birr
+  period: 2020-03
+  input:
+    salaire: 10000
+    indemnite_transport_itinerant: 2500
+  output:
+    # cap min(10,000 / 4, 2,200) = 2,200; excess 300
+    indemnites_imposables: 300
+
+- name: Home-workplace transport above 600 birr
+  period: 2020-03
+  input:
+    salaire: 3000
+    indemnite_transport_domicile_travail: 800
+  output:
+    # 800 - 600
+    indemnites_imposables: 200
+
+- name: Per diem, 4% of the salary above 500 birr a day
+  period: 2020-03
+  input:
+    salaire: 15000
+    per_diem: 3500
+    per_diem_jours: 5
+  output:
+    # max(500, 4% x 15,000 = 600) x 5 days = 3,000; excess 500
+    indemnites_imposables: 500
+
+- name: Per diem, 500 birr a day above 4% of the salary
+  period: 2020-03
+  input:
+    salaire: 5000
+    per_diem: 2400
+    per_diem_jours: 4
+  output:
+    # max(500, 200) x 4 = 2,000; excess 400
+    indemnites_imposables: 400
+
+- name: Per diem for meals only, lodging reimbursed on receipt
+  period: 2020-03
+  input:
+    salaire: 5000
+    per_diem: 1500
+    per_diem_jours: 4
+    per_diem_hebergement_rembourse: true
+  output:
+    # max(300, 2.5% x 5,000 = 125) x 4 = 1,200; excess 300
+    indemnites_imposables: 300
+
+- name: Per diem of a manager
+  period: 2020-03
+  input:
+    salaire: 30000
+    dirigeant: true
+    per_diem: 5000
+    per_diem_jours: 3
+  output:
+    # max(1,000, 5% x 30,000 = 1,500) x 3 = 4,500; excess 500
+    indemnites_imposables: 500
+
+- name: Per diem of a manager, meals only
+  period: 2020-03
+  input:
+    salaire: 30000
+    dirigeant: true
+    per_diem_hebergement_rembourse: true
+    per_diem: 5000
+    per_diem_jours: 3
+  output:
+    # max(600, 3% x 30,000 = 900) x 3 = 2,700; excess 2,300
+    indemnites_imposables: 2300
+
+- name: Per diem paid by a public body, wholly exempt
+  period: 2020-03
+  input:
+    salaire: 5000
+    per_diem: 5000
+    per_diem_jours: 3
+    per_diem_administration_publique: true
+  output:
+    indemnites_imposables: 0
+
+- name: Hazardous working conditions, medium harm
+  period: 2020-03
+  input:
+    salaire: 4000
+    indemnite_penibilite_conditions: 2000
+    degre_penibilite_conditions: moyen
+  output:
+    # 2,000 - 40% x 4,000
+    indemnites_imposables: 400
+
+- name: Hazardous working conditions, degree not evidenced
+  period: 2020-03
+  input:
+    salaire: 4000
+    indemnite_penibilite_conditions: 2000
+  output:
+    # 2,000 - 25% x 4,000
+    indemnites_imposables: 1000
+
+- name: Hazardous working conditions, high harm, within the cap
+  period: 2020-03
+  input:
+    salaire: 4000
+    indemnite_penibilite_conditions: 2000
+    degre_penibilite_conditions: eleve
+  output:
+    # 60% x 4,000 = 2,400 >= 2,000
+    indemnites_imposables: 0
+
+- name: First month of the directive (Miyazia 2011 E.C., from 9 April 2019)
+  period: 2019-04
+  input:
+    salaire: 4000
+    indemnite_transport_itinerant: 2000
+  output:
+    # 2,000 - 4,000 / 4
+    indemnites_imposables: 1000
+
+- name: Before the directive, allowances not modelled
+  period: 2019-03
+  input:
+    salaire: 4000
+    indemnite_transport_itinerant: 2000
+  output:
+    indemnites_imposables: 0
