@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.1
+
+* CI: YAML validation of the parameters by the Tax-Benefit control center (workflow validate_yaml.yml of
+  tax-benefit/actions @v2.2.0, parameters_path openfisca_ethiopia/parameters).
+* openfisca_ethiopia/units.yaml: units used by the parameters (/1, currency, currency-ETB, kWh, m3), required by
+  the validator.
+
 ## 0.6.0
 
 * Tax on business income (Schedule C), annual, on a tax year beginning on 8 July (period "year:YYYY-07"):

@@ -1,28 +1,26 @@
-# Units of the parameters, read by the legislation explorer
-# (legislation-parameters-explorer, UNITS_FILE_PATH) and by json-model.
 - name: /1
   label:
     one: percent
     other: percent
   ratio: true
   short_label: "%"
+- name: currency
+  label:
+    one: Birr
+    other: Birr
+  short_label: ETB
 - name: currency-ETB
   label:
-    one: Ethiopian birr
-    other: Ethiopian birr
+    one: Birr
+    other: Birr
   short_label: ETB
-- name: year
+- name: kWh
   label:
-    one: year
-    other: years
-  short_label:
-    one: yr
-    other: yrs
-- name: month
+    one: kilowatt-hour
+    other: kilowatt-hours
+  short_label: kWh
+- name: m3
   label:
-    one: month
-    other: months
-- name: day
-  label:
-    one: day
-    other: days
+    one: cubic metre
+    other: cubic metres
+  short_label: m³
